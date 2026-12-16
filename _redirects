@@ -9,3 +9,6 @@
 /general-contractor-partnership/  /#apply-gc   301
 /contact                          /#book       301
 /contact/                         /#book       301
+
+# autopilot tooling is not part of the public site
+/_autopilot/*                     /            301

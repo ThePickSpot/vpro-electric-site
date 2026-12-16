@@ -1,0 +1,33 @@
+{
+  "business": "V-PRO Electric",
+  "site": "https://vproelectric.com/",
+  "shell_page": "areas/boca-raton/index.html",
+  "drive_inbox_folder_id": "1dg-ss3NEGC6YjYNHxbRx_oqXFhe-6XOc",
+  "drive_root_folder_id": "190UTsRDvrW0N0pcNkCRjhscHg_e_rv7P",
+  "services": {
+    "residential-electrical": "Residential electrical",
+    "luxury-lighting-smart-home": "Luxury lighting & smart home",
+    "panel-upgrades": "Service & panel upgrades",
+    "electrical-installations": "Complete electrical installations",
+    "diagnostics-repairs": "Diagnostics & repairs",
+    "commercial-electrical": "Commercial electrical",
+    "camera-surveillance": "Camera surveillance"
+  },
+  "cities": ["fort-lauderdale","oakland-park","lauderdale-by-the-sea","pompano-beach","lauderhill","plantation","coral-springs","lighthouse-point","hillsboro-beach","deerfield-beach","boca-raton","highland-beach","delray-beach","boynton-beach","lantana","lake-worth-beach","greenacres","wellington","west-palm-beach","riviera-beach","palm-beach-gardens"],
+  "banned": [
+    ["generator", "never mention generators"],
+    ["transfer switch", "never mention transfer switches"],
+    ["chase", "never name the bank client"],
+    ["jpmorgan", "never name the bank client"],
+    ["$400", "internal pricing only"],
+    ["half-day", "internal pricing only"],
+    ["half day", "internal pricing only"],
+    ["free estimate", "no free estimates offered"],
+    ["disconnect", "use 'safety switch' wording"],
+    ["bbb accredited", "accreditation expired"],
+    ["google guaranteed", "not enrolled"],
+    ["[unverified]", "unresolved fact, ask the owner"]
+  ],
+  "license_max_count": 1,
+  "license_string": "EC13004666"
+}
