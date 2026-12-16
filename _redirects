@@ -1,0 +1,11 @@
+# old site URLs -> new site (301)
+/about                            /#owner      301
+/about/                           /#owner      301
+/gallery                          /#projects   301
+/gallery/                         /#projects   301
+/testimonials                     /            301
+/testimonials/                    /            301
+/general-contractor-partnership   /#apply-gc   301
+/general-contractor-partnership/  /#apply-gc   301
+/contact                          /#book       301
+/contact/                         /#book       301

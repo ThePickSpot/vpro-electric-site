@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vproelectric.com/sitemap.xml
