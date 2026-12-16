@@ -11,4 +11,4 @@
 /contact/                         /#book       301
 
 # autopilot tooling is not part of the public site
-/_autopilot/*                     /            301
+/_autopilot/*                     /            301!
