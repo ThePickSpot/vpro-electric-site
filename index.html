@@ -406,6 +406,23 @@ footer .lic{font-size:11px;opacity:.6}
 #services .svc p{display:none}
 #services .svc a.cta p{display:block;font-size:13px}
 }
+/* fly-through */
+#fly{position:relative;height:720vh;background:#05070c}
+#fly .fst{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#fly canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#fly .fst::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(5,7,12,.72) 0,rgba(5,7,12,.25) 38%,rgba(5,7,12,0) 60%),linear-gradient(0deg,rgba(5,7,12,.55) 0,rgba(5,7,12,0) 30%)}
+#fly .fcap{position:absolute;z-index:2;left:max(24px,calc((100vw - 1240px)/2 + 24px));bottom:clamp(64px,14vh,140px);max-width:min(440px,calc(100vw - 48px));opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.2,.7,.2,1),transform .6s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+#fly .fcap.on{opacity:1;transform:none;pointer-events:auto}
+#fly .fcap small{display:block;font:600 12px/1 Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#d8c49a;margin-bottom:12px}
+#fly .fcap h2{font-size:clamp(26px,3vw,40px);line-height:1.12;margin:0 0 10px;color:#fff}
+#fly .fcap p{margin:0;color:#cfccc6;font-size:16px;line-height:1.55}
+#fly .fcap .row{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+#fly .fbar{position:absolute;z-index:2;left:0;right:0;bottom:0;height:2px;background:rgba(216,196,154,.12)}
+#fly .fbar i{display:block;height:100%;background:linear-gradient(90deg,#d8c49a,#F77F00);transform-origin:0 50%;transform:scaleX(0);box-shadow:0 0 10px rgba(247,127,0,.6)}
+#fly .ftag{position:absolute;z-index:2;right:max(24px,calc((100vw - 1240px)/2 + 24px));top:clamp(80px,12vh,120px);font:600 11px/1 Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+#fly .mb{display:none}#fly.sm .mb{display:block}#fly.sm .dk{display:none}
+@media (max-width:980px){#fly{height:640vh}#fly .fst::after{background:linear-gradient(0deg,rgba(5,7,12,.85) 0,rgba(5,7,12,.35) 34%,rgba(5,7,12,0) 55%)}#fly .fcap{bottom:84px}#fly .fcap p{font-size:15px}#fly .ftag{top:76px}}
+@media (prefers-reduced-motion:reduce){#fly{height:420vh}#fly .fcap{transition:none}}
 </style>
 </head>
 <body>
@@ -429,6 +446,20 @@ footer .lic{font-size:11px;opacity:.6}
   <div class="stage" aria-hidden="true"><img fetchpriority="high" decoding="async" srcset="img/f377508e61-960.webp 960w, img/f377508e61.webp 1920w" sizes="100vw" id="heroImg" alt="" src="img/f377508e61.webp"><canvas id="heroCv" data-ax=".52"></canvas></div>
 </div>
 
+<section id="fly" data-src="img/" aria-label="Walk through real V-PRO lighting installations">
+  <div class="fst">
+    <canvas aria-hidden="true"></canvas>
+    <div class="ftag">Real V-PRO installations</div>
+    <div class="fcap"><small>Step inside</small><h2>Scroll to walk through the work.</h2><p>Every interior that follows is a real V-PRO install, photographed on site.</p></div>
+    <div class="fcap"><small>01 · Entry</small><h2>Statement fixtures, set to the room.</h2><p>A crystal flush mount sets the tone the moment the door opens.</p></div>
+    <div class="fcap"><small>02 · Feature lighting</small><h2>Hung, leveled and centered.</h2><p>A spiral LED chandelier suspended over a floating staircase.</p></div>
+    <div class="fcap"><small>03 · Kitchen</small><h2>Light you see, fixtures you don't.</h2><p class="dk">Concealed LED washing the island waterfall.</p><p class="mb">Under-cabinet LED across the counters, no fixture in sight.</p></div>
+    <div class="fcap"><small>04 · Accent</small><h2>Built-ins that glow from within.</h2><p>Display cabinets lit shelf by shelf.</p></div>
+    <div class="fcap"><small>05 · Chandeliers</small><h2>Assembled, hung and tuned.</h2><p>Chandeliers installed level and centered to the room.</p></div>
+    <div class="fcap"><small>One licensed team</small><h2>Light it. Power it. Automate it.</h2><p>From the panel to the last fixture, planned and installed by V-PRO.</p><div class="row"><a class="btn c" href="#book" data-open="book">Book a consultation</a><a class="btn co" href="tel:+16469726950">Call (646)&nbsp;972-6950</a></div></div>
+    <div class="fbar"><i></i></div>
+  </div>
+</section>
 <section class="trust"><div class="w">
   <div><b>Licensed &amp; Insured</b></div>
   <div><b>Permits &amp; Inspections</b></div>
@@ -1509,5 +1540,6 @@ const set=o=>{b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'C
 b.addEventListener('click',()=>set(m.hidden));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});addEventListener('resize',()=>{if(innerWidth>980)set(false)})})();
 </script>
+<script src="assets/fly.js" defer></script>
 </body>
 </html>
