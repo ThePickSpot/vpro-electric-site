@@ -10,5 +10,9 @@
 /contact                          /#book       301
 /contact/                         /#book       301
 
+# old lead-page subdomain (Google still links to it)
+https://leads.vproelectric.com/*   https://vproelectric.com/   301!
+http://leads.vproelectric.com/*    https://vproelectric.com/   301!
+
 # autopilot tooling is not part of the public site
 /_autopilot/*                     /            301!
