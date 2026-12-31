@@ -776,7 +776,7 @@ document.querySelectorAll('.acols a').forEach(a=>{const g=document.querySelector
 $('faqList').innerHTML=F.map(f=>'<details><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>').join('');
 $('svcSel').innerHTML+=['Outlet or switch not working','Breaker keeps tripping','Lights flickering or dimming','Power out in part of the home','Light fixture or ceiling fan install','New outlet or circuit','EV charger','Panel or service upgrade','Something else'].map(o=>'<option>'+o+'</option>').join('');
 
-window.BOOK_CAL='https://calendar.google.com/calendar/appointments/schedules/AcZssZ2VWlmO5a2_cTWjxKqZdv0NmxWr8RB3EhKBCES2yOhal1fS0fuofUZO6_eHWNYpryyVNeExZT07?gv=true';
+window.BOOK_CAL='https://calendar.google.com/calendar/appointments/schedules/AcZssZ0_cqgP1dRL9vhWXWVJb_Ocn-EWqrG7tQ7YDen10rcyi1z7JfQdBiFmJh6_B-_U0cIpWmn72Ef0?gv=true';
 const FT={choose:['What do you need?',"Pick one and we'll ask only what matters."],service:['Book service',BOOK_CAL?'Tell us what is going on, then pick a time.':'Tell us what is going on and where.'],consult:['Book a consultation','A few questions so we come prepared.']};const setMode=m=>{m=FT[m]?m:'choose';const f=$('f');f.className=m;$('reqType').value=m==='service'?'Service visit':m==='consult'?'Consultation':'';$('fH').textContent=FT[m][0];$('fP').textContent=FT[m][1];$('svcSel').required=m==='service';$('addrIn').required=m==='service';$('urgSel').required=m==='service';f.querySelector('[type=submit]').textContent=BOOK_CAL&&m==='service'?'Continue to pick a time':'Send request'};window.setMode=setMode;
 document.addEventListener('click',e=>{const a=e.target.closest('[data-mode],[data-set]');if(a)setMode(a.dataset.mode||a.dataset.set)});
 
