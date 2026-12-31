@@ -11,7 +11,7 @@
     {f:'glide',fx:.48,fy:.50,ext:1,seq:64,w:2.2,h:.8},
     {f:'s4',fx:.46,fy:.17},
     {f:'s1',fx:.55,fy:.30},
-    (small?{f:'r3',fx:.62,fy:.28}:{f:'s2',fx:.42,fy:.52}),
+    (small?{f:'r3',fx:.45,fy:.45}:{f:'s2',fx:.42,fy:.52}),
     {f:'s6',fx:.51,fy:.45},
     {f:'s3',fx:.49,fy:.42},
     {f:'villa',fx:.445,fy:.553,ext:1,out:1}
