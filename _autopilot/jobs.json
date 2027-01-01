@@ -1,1 +1,22 @@
-{"jobs": {}}
+{
+ "jobs": {
+  "cc-plantation-emergency-light": {
+   "slug": "emergency-light-replacement-plantation-1",
+   "status": "draft",
+   "page": {
+    "slug": "emergency-light-replacement-plantation-1",
+    "path": "projects/emergency-light-replacement-plantation-1/",
+    "h1": "Emergency light replacement in Plantation, FL",
+    "service": "commercial-electrical",
+    "city": "plantation",
+    "thumb": "img/pc9501419e0-495.webp",
+    "alt": "New emergency light with both lamps on during the test",
+    "property": "Office"
+   }
+  }
+ },
+ "block_pages": [
+  "areas/plantation/index.html",
+  "services/commercial-electrical/index.html"
+ ]
+}
